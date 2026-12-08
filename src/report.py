@@ -35,6 +35,10 @@ SMALL = ParagraphStyle("SMALL", parent=BODY, fontSize=8.2, leading=11, textColor
 TITLE = ParagraphStyle("TITLE", parent=styles["Title"], fontName="Helvetica-Bold", fontSize=25,
                        textColor=TEAL, leading=29, spaceAfter=6)
 SUB = ParagraphStyle("SUB", parent=BODY, fontSize=11, textColor=colors.HexColor("#455A60"), spaceAfter=2)
+NAME = ParagraphStyle("NAME", parent=BODY, fontName="Helvetica-Bold", fontSize=15,
+                      textColor=colors.HexColor("#1F3A40"), spaceBefore=6, spaceAfter=2, leading=19)
+CONTACT = ParagraphStyle("CONTACT", parent=BODY, fontSize=9, leading=12.5,
+                         textColor=colors.HexColor("#455A60"), spaceAfter=0)
 
 
 def P(text, style=BODY):
@@ -87,19 +91,26 @@ def main():
     doc = SimpleDocTemplate(
         str(ROOT / "reports/Freight_Rate_Report.pdf"), pagesize=A4,
         leftMargin=2.0 * cm, rightMargin=2.0 * cm, topMargin=1.7 * cm, bottomMargin=1.7 * cm,
-        title="Freight Rate Prediction - Assessment Report", author="Candidate",
+        title="Freight Rate Prediction - Assessment Report", author="Piyush Gupta",
     )
     story = []
 
     # ---------------- cover ----------------
     story += [
-        Spacer(1, 4.5 * cm),
+        Spacer(1, 3.2 * cm),
         P("Freight Rate Prediction", TITLE),
         P("Machine Learning Engineer Assessment", SUB),
+        P("Piyush Gupta", NAME),
+        P('Email: <link href="mailto:piyushji16@gmail.com" color="#064A56">piyushji16@gmail.com</link>'
+          '&nbsp;&nbsp;|&nbsp;&nbsp;Phone: <link href="tel:+916207931550" color="#064A56">6207931550</link>', CONTACT),
+        P('LinkedIn: <link href="https://www.linkedin.com/in/guptapiyush16/" color="#064A56">'
+          'linkedin.com/in/guptapiyush16</link>&nbsp;&nbsp;|&nbsp;&nbsp;GitHub: '
+          '<link href="https://github.com/guptapiyush16/Spotter---Machine-Learning-Engineer-Assessment/tree/main" '
+          'color="#064A56">Spotter ML Engineer Assessment</link>', CONTACT),
         Spacer(1, 0.5 * cm),
         Table([[""]], colWidths=[4.5 * cm], rowHeights=[0.14 * cm],
               style=[("BACKGROUND", (0, 0), (-1, -1), ACCENT)]),
-        Spacer(1, 1.0 * cm),
+        Spacer(1, 0.9 * cm),
         P("<b>Deliverables covered by this report</b>", H2),
         P("1. Validation / train-test split approach and model rationale.<br/>"
           "2. Results on a strict time-based backtest.<br/>"
