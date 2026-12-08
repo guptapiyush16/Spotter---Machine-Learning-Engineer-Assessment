@@ -101,8 +101,6 @@ def main():
         P("Freight Rate Prediction", TITLE),
         P("Machine Learning Engineer Assessment", SUB),
         P("Piyush Gupta", NAME),
-        P('Email: <link href="mailto:piyushji16@gmail.com" color="#064A56">piyushji16@gmail.com</link>'
-          '&nbsp;&nbsp;|&nbsp;&nbsp;Phone: <link href="tel:+916207931550" color="#064A56">6207931550</link>', CONTACT),
         P('LinkedIn: <link href="https://www.linkedin.com/in/guptapiyush16/" color="#064A56">'
           'linkedin.com/in/guptapiyush16</link>&nbsp;&nbsp;|&nbsp;&nbsp;GitHub: '
           '<link href="https://github.com/guptapiyush16/Spotter---Machine-Learning-Engineer-Assessment/tree/main" '
