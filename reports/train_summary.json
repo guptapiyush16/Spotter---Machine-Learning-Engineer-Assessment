@@ -1,0 +1,13 @@
+{
+  "train_rows": 48000,
+  "train_start": "2025-01-01",
+  "train_end": "2025-10-31",
+  "backtest_mean": {
+    "MAE": 98.6772,
+    "RMSE": 624.8836,
+    "MAPE": 4.4518,
+    "WAPE": 4.1555,
+    "R2": 0.8284,
+    "bias_pct": 1.5027
+  }
+}

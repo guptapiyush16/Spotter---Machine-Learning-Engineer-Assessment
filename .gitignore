@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+scorer_results/*.png.tmp
+
+# Root-level copies of the provided inputs (canonical copies live in data/)
+/train-test.csv
+/validation.csv
+/validation-predictions-template.csv
+/december-chart-inputs.csv
+
+# Provided assessment datasets are not committed
+/data/*.csv
